@@ -1,0 +1,10 @@
+.vscode
+__pycache__
+.DS_Store
+data
+toy-ende.tar.gz
+toy-ende
+eole
+wandb
+*.log
+article_old
